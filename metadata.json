@@ -1,0 +1,6 @@
+{
+  "name": "Enjo Constructions",
+  "description": "Premium, modern, and trustworthy website for affordable Ugandan home designs, 3D floor plans, construction consultations, and building tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
