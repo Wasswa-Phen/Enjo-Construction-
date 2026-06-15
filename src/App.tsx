@@ -43,7 +43,7 @@ const SHOWCASE_PLANS = [
     category: "Two-Storey",
     dimensions: "6.30m Width x 7.30m Length",
     description: "Multi-level contemporary architectural layout designed systematically for standard plot dimensions in Wakiso and Kampala. High ceilings, a grand corner cantilever beam, open kitchen bar and laundry alcoves. Maximizes vertical living areas beautifully.",
-    imagePath: "/input_file_0.png",
+    imagePath: "./input_file_0.png",
     specs: {
       cement: "145 Bags (32.5R plaster / 42.5N columns)",
       bricks: "12,800 Premium Clay Bricks",
@@ -57,7 +57,7 @@ const SHOWCASE_PLANS = [
     category: "Two-Storey",
     dimensions: "6.00m Width x 7.00m Length",
     description: "Striking grey and clean white geometric villa layout featuring a dedicated master view balcony, covered veranda, and deep solar shading. Optimizes floor spans to reduce timber structure fees by up to 30% without sacrificing luxury.",
-    imagePath: "/input_file_1.png",
+    imagePath: "./input_file_1.png",
     specs: {
       cement: "120 Bags total mixed cement",
       bricks: "10,500 Standard Site Bricks",
@@ -71,7 +71,7 @@ const SHOWCASE_PLANS = [
     category: "Bungalow",
     dimensions: "12.50m Width x 8.00m Length",
     description: "The gold standard of standard suburban Ugandan family homes. Beautiful hip-roof profile, spacious separate dining sector, laundry washing yard, front veranda, and double outer masonry skin to block equatorial moisture permanently.",
-    imagePath: "/input_file_2.png",
+    imagePath: "./input_file_2.png",
     specs: {
       cement: "175 Bags standard masonry cement",
       bricks: "16,200 Bricks with 7% typical truck waste factor",
